@@ -14264,7 +14264,7 @@
             ["xbox-na"] = {
               ["--"] = {
                 ["--"] = {
-                  ["average"]="450", ["date"]="2026-11-28", ["commonQuantity"]="1", ["minimum"]="99", ["maximum"]="950"
+                  ["average"]="915", ["date"]="2026-11-29", ["commonQuantity"]="1", ["minimum"]="200", ["maximum"]="3811"
                 }
               }
             },
@@ -29364,7 +29364,7 @@
             ["xbox-na"] = {
               ["--"] = {
                 ["--"] = {
-                  ["average"]="2031", ["date"]="2026-11-28", ["commonQuantity"]="1", ["minimum"]="200", ["maximum"]="3000"
+                  ["average"]="750", ["date"]="2026-11-29", ["commonQuantity"]="1", ["minimum"]="200", ["maximum"]="1031"
                 }
               }
             },

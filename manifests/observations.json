@@ -22250,20 +22250,20 @@
       "uncompressedBytes": 66430
     },
     "data/segments/observations/xbox-na/2026/11/01.jsonl.gz": {
-      "records": 434,
-      "sha256": "f00f993eb49a6cdea56f56c12de591e16d5ebf6bc5991ec3e1e9968e0227b4bb",
+      "records": 436,
+      "sha256": "dad85820b7f44be71a0881efe8e2456df6f0a65442b0e1e7021b263a54f2b9fa",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4870,
-      "uncompressedBytes": 72350
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4880,
+      "uncompressedBytes": 72683
     },
     "data/segments/observations/xbox-na/2026/11/02.jsonl.gz": {
-      "records": 386,
-      "sha256": "fb1ec6da30557e1e0b6762b5ce62919d24581e76e5dd6242c21a05c30e75a4f6",
+      "records": 387,
+      "sha256": "97b7c1a058085d993d7fd3062d712943f9ee3984778162970176b60c3c658273",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4520,
-      "uncompressedBytes": 64322
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4525,
+      "uncompressedBytes": 64485
     },
     "data/segments/observations/xbox-na/2026/11/03.jsonl.gz": {
       "records": 392,
@@ -22274,12 +22274,12 @@
       "uncompressedBytes": 65426
     },
     "data/segments/observations/xbox-na/2026/11/04.jsonl.gz": {
-      "records": 468,
-      "sha256": "6c39c3c7cf0bf86105634b955981463295989fdfd57f90ba0c7dc1753fa296bd",
+      "records": 469,
+      "sha256": "cbc005ec756170696421dc3c72f0770ff5bd5bcfa43cb5e3e0aa26be53a4cadc",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5436,
-      "uncompressedBytes": 78070
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5439,
+      "uncompressedBytes": 78237
     },
     "data/segments/observations/xbox-na/2026/11/05.jsonl.gz": {
       "records": 388,
@@ -22290,20 +22290,20 @@
       "uncompressedBytes": 64754
     },
     "data/segments/observations/xbox-na/2026/11/06.jsonl.gz": {
-      "records": 438,
-      "sha256": "3da3012688df946f46090456614225b30223459a71d1cdec1c133311085ae94c",
+      "records": 440,
+      "sha256": "b59944b76e1ba8b023ac7c4edeeeec7553e31f379b4f9a510650fb5092645eef",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4980,
-      "uncompressedBytes": 72931
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4990,
+      "uncompressedBytes": 73264
     },
     "data/segments/observations/xbox-na/2026/11/07.jsonl.gz": {
-      "records": 450,
-      "sha256": "8b969d06bc1a735209d6a28e09bbc8344e2b747b0f3af0f4d6bf4aad53ebbc4b",
+      "records": 451,
+      "sha256": "23f85821b12b704f7ff09c80c3d3c52f6ec7de6ef8d9b360990d4b23566a4a22",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5217,
-      "uncompressedBytes": 74926
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5222,
+      "uncompressedBytes": 75089
     },
     "data/segments/observations/xbox-na/2026/11/08.jsonl.gz": {
       "records": 414,
@@ -22314,12 +22314,12 @@
       "uncompressedBytes": 69126
     },
     "data/segments/observations/xbox-na/2026/11/09.jsonl.gz": {
-      "records": 420,
-      "sha256": "827a3c5858220b66f79396659639046578f5631fad44561ea53291c3c1a09b4b",
+      "records": 421,
+      "sha256": "e569fb27ab5042f0e28a94eb0d6ac699c2d34b3cf41c553ba1343e423a478c08",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4921,
-      "uncompressedBytes": 69840
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4926,
+      "uncompressedBytes": 70005
     },
     "data/segments/observations/xbox-na/2026/11/10.jsonl.gz": {
       "records": 396,
@@ -22362,12 +22362,12 @@
       "uncompressedBytes": 68494
     },
     "data/segments/observations/xbox-na/2026/11/15.jsonl.gz": {
-      "records": 388,
-      "sha256": "6c279d6401065ed7ba0f04c8609dbeda9dce88ced789ce96883eba0eaba22d9a",
+      "records": 389,
+      "sha256": "f1d85727754697baaed41528564be5bb5c1fc818cc1a84ff2c50c0c544c20600",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4546,
-      "uncompressedBytes": 64720
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4550,
+      "uncompressedBytes": 64885
     },
     "data/segments/observations/xbox-na/2026/11/16.jsonl.gz": {
       "records": 372,
@@ -22378,12 +22378,12 @@
       "uncompressedBytes": 62010
     },
     "data/segments/observations/xbox-na/2026/11/17.jsonl.gz": {
-      "records": 414,
-      "sha256": "f1e3948802c55768c5d66e032ae282eace7f8a16987a4a0411c27d5208cff90a",
+      "records": 415,
+      "sha256": "92aa5b06248a1fd16ff6e5d76ac009573daf9ace3914a7d2e9a20024b84aa9a0",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4820,
-      "uncompressedBytes": 69064
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4818,
+      "uncompressedBytes": 69227
     },
     "data/segments/observations/xbox-na/2026/11/18.jsonl.gz": {
       "records": 402,
@@ -22394,12 +22394,12 @@
       "uncompressedBytes": 66980
     },
     "data/segments/observations/xbox-na/2026/11/19.jsonl.gz": {
-      "records": 438,
-      "sha256": "a7b8dba091beac9cf9f4b1b0e590b283359895b5534cf86337fc2a9cec9b2c91",
+      "records": 439,
+      "sha256": "7271785412522dc80ae949d93c08ef348295ba7bb313456a9c1e81d716b254ac",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5078,
-      "uncompressedBytes": 73080
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5084,
+      "uncompressedBytes": 73249
     },
     "data/segments/observations/xbox-na/2026/11/20.jsonl.gz": {
       "records": 446,
@@ -22426,12 +22426,12 @@
       "uncompressedBytes": 66172
     },
     "data/segments/observations/xbox-na/2026/11/23.jsonl.gz": {
-      "records": 394,
-      "sha256": "98948a29be9364f50f3502d02be5595e717b4e73a90e020a38942305a098619e",
+      "records": 395,
+      "sha256": "ab5a935d11ba00557565f69a342037815721ffc4d07c6e79f81a2287dc8c69b4",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4596,
-      "uncompressedBytes": 65630
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4599,
+      "uncompressedBytes": 65795
     },
     "data/segments/observations/xbox-na/2026/11/24.jsonl.gz": {
       "records": 346,
@@ -22450,20 +22450,20 @@
       "uncompressedBytes": 73598
     },
     "data/segments/observations/xbox-na/2026/11/26.jsonl.gz": {
-      "records": 426,
-      "sha256": "e8271b64ac023071f481387fe4df8a5aad763c17db9f2d4a76aaecc6fd6c55bf",
+      "records": 427,
+      "sha256": "a99b3e936676a2ee801502448af546644b49df9779068574dd9050ed637a9b81",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4977,
-      "uncompressedBytes": 70994
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4981,
+      "uncompressedBytes": 71158
     },
     "data/segments/observations/xbox-na/2026/11/27.jsonl.gz": {
-      "records": 446,
-      "sha256": "f0e9312421a4d3a275ec6b27fc2a3787f0ecd6101953f5ac6aa88d378e1f15cc",
+      "records": 447,
+      "sha256": "ca183d030ee173554a548f4797c960efd6649902fc46cc30d6b237b10fe6a265",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5205,
-      "uncompressedBytes": 74446
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5212,
+      "uncompressedBytes": 74615
     },
     "data/segments/observations/xbox-na/2026/11/28.jsonl.gz": {
       "records": 412,
@@ -22490,36 +22490,36 @@
       "uncompressedBytes": 66362
     },
     "data/segments/observations/xbox-na/2026/11/31.jsonl.gz": {
-      "records": 462,
-      "sha256": "928c33544848259d3cc2971b533767c5531acae97e925902af195a1ae9be6d64",
+      "records": 463,
+      "sha256": "385b35634472c23f3a093cbc8b6de8621ed73af2c6806de5e950591e50e0df93",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5414,
-      "uncompressedBytes": 76909
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5418,
+      "uncompressedBytes": 77075
     },
     "data/segments/observations/xbox-na/2026/11/32.jsonl.gz": {
-      "records": 408,
-      "sha256": "46817f4d50756d2bbcb39a51f87d4d5a07fe00e43271b38d47bf9033ea707236",
+      "records": 409,
+      "sha256": "1286ab4c085e789c0997ce8aecaa3b3da2ec17bec09771e5b9fd40cdd053bbfb",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4752,
-      "uncompressedBytes": 67916
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4761,
+      "uncompressedBytes": 68080
     },
     "data/segments/observations/xbox-na/2026/11/33.jsonl.gz": {
-      "records": 398,
-      "sha256": "889797de143f9eaec1f3ce6e810df7ba1f16b68a5e2a3c1a717470b2678fe970",
+      "records": 399,
+      "sha256": "af46c0c24dab10057ed6c11c48e8eff1f9044e1e22bf795969939d488d0e1234",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4620,
-      "uncompressedBytes": 66153
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4626,
+      "uncompressedBytes": 66318
     },
     "data/segments/observations/xbox-na/2026/11/34.jsonl.gz": {
-      "records": 414,
-      "sha256": "1a52fa26de26fe676417bb80203a6ee3a9ca11d49bea2d9873239343b5cae2b6",
+      "records": 415,
+      "sha256": "7551d220441c00073ebc00928e395199b800912415ae5475db17a27ae3538547",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4836,
-      "uncompressedBytes": 69024
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4840,
+      "uncompressedBytes": 69188
     },
     "data/segments/observations/xbox-na/2026/11/35.jsonl.gz": {
       "records": 446,
@@ -22530,20 +22530,20 @@
       "uncompressedBytes": 74380
     },
     "data/segments/observations/xbox-na/2026/11/36.jsonl.gz": {
-      "records": 368,
-      "sha256": "a88baa17651670256348d60516bbae5ef8beab4794b0d29ed6b0216076ff681b",
+      "records": 369,
+      "sha256": "c89827da291e8bc218cd1d5c4ce7bf80a345a7c3aea02983dad8d8a02b08f035",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4326,
-      "uncompressedBytes": 61262
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4331,
+      "uncompressedBytes": 61426
     },
     "data/segments/observations/xbox-na/2026/11/37.jsonl.gz": {
-      "records": 384,
-      "sha256": "03f61022a13077a57a07121b5c3f2159a8e1eccd49fa089a5596154f53517312",
+      "records": 385,
+      "sha256": "2b037bc29fca3b9741ef7fad80ea0099ab08b14b8de6e2a4bbaf67c18246bf71",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4510,
-      "uncompressedBytes": 63828
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4516,
+      "uncompressedBytes": 63993
     },
     "data/segments/observations/xbox-na/2026/11/38.jsonl.gz": {
       "records": 450,
@@ -22554,12 +22554,12 @@
       "uncompressedBytes": 75212
     },
     "data/segments/observations/xbox-na/2026/11/39.jsonl.gz": {
-      "records": 442,
-      "sha256": "6d577ff5b36592f076f4c5f522453859fa0dbe4a6e5734c0519e37e328588227",
+      "records": 443,
+      "sha256": "b6b39ba0fd8d3b428c3eb1dd64a360bce84f71327c4713bf3df2904e7d6d8cac",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5109,
-      "uncompressedBytes": 73504
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5113,
+      "uncompressedBytes": 73665
     },
     "data/segments/observations/xbox-na/2026/11/40.jsonl.gz": {
       "records": 400,
@@ -22594,12 +22594,12 @@
       "uncompressedBytes": 75068
     },
     "data/segments/observations/xbox-na/2026/11/44.jsonl.gz": {
-      "records": 406,
-      "sha256": "c82c346a7511e58ea934248618283d963bc1b984fcb793659429dee18fbed9c5",
+      "records": 407,
+      "sha256": "18314c78e1210cad5f49bb940631627ff1922cbc05f8293d1513e6f985ad910f",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4695,
-      "uncompressedBytes": 67540
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4699,
+      "uncompressedBytes": 67703
     },
     "data/segments/observations/xbox-na/2026/11/45.jsonl.gz": {
       "records": 422,
@@ -22610,28 +22610,28 @@
       "uncompressedBytes": 70272
     },
     "data/segments/observations/xbox-na/2026/11/46.jsonl.gz": {
-      "records": 404,
-      "sha256": "71354ff2dc831f28db271ddcf37b906f8e0942af0a18ab8e8d288eb75fb6088a",
+      "records": 405,
+      "sha256": "16a10ed3a4bf78745be50b737e9850dd11d17ed70870d3cd89175b4cca8dee26",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4687,
-      "uncompressedBytes": 67400
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4691,
+      "uncompressedBytes": 67566
     },
     "data/segments/observations/xbox-na/2026/11/47.jsonl.gz": {
-      "records": 434,
-      "sha256": "837bc13941476b956ca44daaf1fc53c6a9dd610f9118c2237870da1cbd7719ff",
+      "records": 435,
+      "sha256": "5a51014a1c2dd524f3070cbd91f6fff95a13a9e057a513587fc92fe7a7b7cf79",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5103,
-      "uncompressedBytes": 72278
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5113,
+      "uncompressedBytes": 72441
     },
     "data/segments/observations/xbox-na/2026/11/48.jsonl.gz": {
-      "records": 420,
-      "sha256": "43b165156cf75c38e48bf227f5f4d90b090991c238dd99a1e77fbf926fd3674f",
+      "records": 421,
+      "sha256": "7c1b64b8ae2746d48bbc80075ca8f5e8b3aeab885bf9c7ba678f47dcc65b9711",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4893,
-      "uncompressedBytes": 69979
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4897,
+      "uncompressedBytes": 70143
     },
     "data/segments/observations/xbox-na/2026/11/49.jsonl.gz": {
       "records": 382,
@@ -22650,20 +22650,20 @@
       "uncompressedBytes": 59286
     },
     "data/segments/observations/xbox-na/2026/11/51.jsonl.gz": {
-      "records": 416,
-      "sha256": "f84056fb68b2911faefa27d00c19f04e81e1dd6f4406383dcf37ab6fe9078380",
+      "records": 417,
+      "sha256": "60f5c0bce35102fab681a428d98f401dec9ab1a1fdf1c882436ff728fb5c0c81",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4956,
-      "uncompressedBytes": 69271
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4962,
+      "uncompressedBytes": 69435
     },
     "data/segments/observations/xbox-na/2026/11/52.jsonl.gz": {
-      "records": 452,
-      "sha256": "650562ee7ba1d60328a78af48b6381a3ff486290c77fb6ed4db6bf6a0698f04a",
+      "records": 453,
+      "sha256": "14b142ba840922820f99ee69773a4c60524949284bf0f5c3fbbad3dd85029812",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5283,
-      "uncompressedBytes": 75408
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5287,
+      "uncompressedBytes": 75576
     },
     "data/segments/observations/xbox-na/2026/11/53.jsonl.gz": {
       "records": 432,
@@ -22682,12 +22682,12 @@
       "uncompressedBytes": 61358
     },
     "data/segments/observations/xbox-na/2026/11/55.jsonl.gz": {
-      "records": 418,
-      "sha256": "132a936b68867cc407822d7084717d430d212a33e9aced93a515ae5e597496f8",
+      "records": 419,
+      "sha256": "98fdb21d85263e065b501a3fcab31bd5c75435d9ab8ec6f68aeca56536a99a92",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4864,
-      "uncompressedBytes": 69502
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4865,
+      "uncompressedBytes": 69663
     },
     "data/segments/observations/xbox-na/2026/11/56.jsonl.gz": {
       "records": 364,
@@ -22698,12 +22698,12 @@
       "uncompressedBytes": 60762
     },
     "data/segments/observations/xbox-na/2026/11/57.jsonl.gz": {
-      "records": 462,
-      "sha256": "2471ea6a4560bb125d5a6412dbc5185c5c8a6f5dff98527ab496c8ebdea40342",
+      "records": 464,
+      "sha256": "695f7053c5efe1317da5369d95b794ec1fe16d7e94d9fd1163bcd05dc5884ea0",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5202,
-      "uncompressedBytes": 77040
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5209,
+      "uncompressedBytes": 77370
     },
     "data/segments/observations/xbox-na/2026/11/58.jsonl.gz": {
       "records": 394,
@@ -22714,12 +22714,12 @@
       "uncompressedBytes": 65596
     },
     "data/segments/observations/xbox-na/2026/11/59.jsonl.gz": {
-      "records": 402,
-      "sha256": "696755e1f77eaa7922f0bd1f67d2fb7a422f1eaccedbf136bf3d5018e625fec0",
+      "records": 403,
+      "sha256": "b6fb2dfca4063d5ad13582eec858e8ce653b506586f0d214df1ff4ef9ed04c1b",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4694,
-      "uncompressedBytes": 66956
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4701,
+      "uncompressedBytes": 67121
     },
     "data/segments/observations/xbox-na/2026/11/60.jsonl.gz": {
       "records": 390,
@@ -22730,12 +22730,12 @@
       "uncompressedBytes": 64928
     },
     "data/segments/observations/xbox-na/2026/11/61.jsonl.gz": {
-      "records": 440,
-      "sha256": "926bda9438f7c7537841d71e7a03e4e6ca0e91e196593709634db971bd6b2dc3",
+      "records": 441,
+      "sha256": "0776a1bc2a15cc74e0c910ffdfde6fd1fe54e0477ef057044e5e182fdf9d8579",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5098,
-      "uncompressedBytes": 73339
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5102,
+      "uncompressedBytes": 73503
     },
     "data/segments/observations/xbox-na/2026/11/62.jsonl.gz": {
       "records": 372,
@@ -22754,28 +22754,28 @@
       "uncompressedBytes": 61046
     },
     "data/segments/observations/xbox-na/2026/11/64.jsonl.gz": {
-      "records": 452,
-      "sha256": "85d4b8797ba3ff3d17d2baf065571cc88f9d8353c14c20cf2e00ca79c62de093",
+      "records": 454,
+      "sha256": "9c8c233e66f7b593401c47548972a0ce21761a54604b0c6605a40e8cd8625e04",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5139,
-      "uncompressedBytes": 75297
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5156,
+      "uncompressedBytes": 75626
     },
     "data/segments/observations/xbox-na/2026/11/65.jsonl.gz": {
-      "records": 464,
-      "sha256": "ced4dc344ff9c8665632b0b7e26dacaedbab1029821afa0ab269459ec86d4f61",
+      "records": 465,
+      "sha256": "e49b4faa713e6bdb677c3b2734067f4f346542b2cae13dd85c200c5980c29674",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5349,
-      "uncompressedBytes": 77394
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5352,
+      "uncompressedBytes": 77558
     },
     "data/segments/observations/xbox-na/2026/11/66.jsonl.gz": {
-      "records": 432,
-      "sha256": "46cca5fba9cea3344cdbe8b490d1d0d9579f8e22ef53389ec5cf1bce838209cc",
+      "records": 433,
+      "sha256": "c8d4dc90e2e73805b452bd36af5e9514c556cddbf6af7c041956db83541546c0",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5053,
-      "uncompressedBytes": 71706
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5055,
+      "uncompressedBytes": 71870
     },
     "data/segments/observations/xbox-na/2026/11/67.jsonl.gz": {
       "records": 374,
@@ -22786,12 +22786,12 @@
       "uncompressedBytes": 62314
     },
     "data/segments/observations/xbox-na/2026/11/68.jsonl.gz": {
-      "records": 434,
-      "sha256": "ceecd3ade3aa38f3e1a64db8b00a2a2d292d223706783e4f7613851ce45654ee",
+      "records": 435,
+      "sha256": "01c08a23dd576730c170a879a38e18798dc1220d7cc8125d7ac0bd338965068d",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5053,
-      "uncompressedBytes": 72276
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5057,
+      "uncompressedBytes": 72441
     },
     "data/segments/observations/xbox-na/2026/11/69.jsonl.gz": {
       "records": 374,
@@ -22834,12 +22834,12 @@
       "uncompressedBytes": 72114
     },
     "data/segments/observations/xbox-na/2026/11/74.jsonl.gz": {
-      "records": 422,
-      "sha256": "200e85fc9e874873f87bd0fab0cdded8c154180b48db14d5a93e81dacecbd7ee",
+      "records": 423,
+      "sha256": "16dce1ab6ff28a244078bd2763d625f12761f6a27779e5c14d9207fa01c02a00",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4922,
-      "uncompressedBytes": 70214
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4927,
+      "uncompressedBytes": 70377
     },
     "data/segments/observations/xbox-na/2026/11/75.jsonl.gz": {
       "records": 442,
@@ -22858,28 +22858,28 @@
       "uncompressedBytes": 66030
     },
     "data/segments/observations/xbox-na/2026/11/77.jsonl.gz": {
-      "records": 394,
-      "sha256": "1ab3395f9c0cb9556bec6457b560b71fc22f46340883e74adb40f211ed5dcd3b",
+      "records": 395,
+      "sha256": "6188f6f16f391c14e792ed40e65014411a38ccdf1177f6d6a572a33489ef8756",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4587,
-      "uncompressedBytes": 65577
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4593,
+      "uncompressedBytes": 65741
     },
     "data/segments/observations/xbox-na/2026/11/78.jsonl.gz": {
-      "records": 404,
-      "sha256": "f5adba72044c674b98f557abe87c013e74291e7915e71dffde394974b7b003cc",
+      "records": 405,
+      "sha256": "28e75fbfe1263d9a0725ec9586c28ee0a1dbd6dc23c111c0ce5c196407b307cf",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4698,
-      "uncompressedBytes": 67394
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4702,
+      "uncompressedBytes": 67563
     },
     "data/segments/observations/xbox-na/2026/11/79.jsonl.gz": {
-      "records": 380,
-      "sha256": "d1800bf2c16d21aee3ab3b95e984ad6eae118a1f99a46a2040bffc014a44f533",
+      "records": 381,
+      "sha256": "b6080a7bbb365b0aa57a3a9da669a9248e4d75fa7c24dbd1e451f879b7aa4385",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4408,
-      "uncompressedBytes": 63290
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4409,
+      "uncompressedBytes": 63454
     },
     "data/segments/observations/xbox-na/2026/11/80.jsonl.gz": {
       "records": 398,
@@ -22890,12 +22890,12 @@
       "uncompressedBytes": 66324
     },
     "data/segments/observations/xbox-na/2026/11/81.jsonl.gz": {
-      "records": 380,
-      "sha256": "a0340230049c458a756329bbeb4fd6f94210f4edc47acd915bb25e58d01df52d",
+      "records": 381,
+      "sha256": "40132a9d7fea6ad7a5a12450f0739e03a9019b1a1ef2f49975f0a5841c7e07b9",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4444,
-      "uncompressedBytes": 63314
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4449,
+      "uncompressedBytes": 63480
     },
     "data/segments/observations/xbox-na/2026/11/82.jsonl.gz": {
       "records": 418,
@@ -22906,12 +22906,12 @@
       "uncompressedBytes": 69780
     },
     "data/segments/observations/xbox-na/2026/11/83.jsonl.gz": {
-      "records": 344,
-      "sha256": "5fdf75d6937d5bdb970f412031c1975628d027dc9629e7ec3efe66225fa5f831",
+      "records": 345,
+      "sha256": "800c51d049efa612864f47466980db366c0c36fe5fe63261475a488d1462f135",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 3977,
-      "uncompressedBytes": 57184
+      "lastDate": "2026-11-29",
+      "compressedBytes": 3980,
+      "uncompressedBytes": 57347
     },
     "data/segments/observations/xbox-na/2026/11/84.jsonl.gz": {
       "records": 380,
@@ -22930,12 +22930,12 @@
       "uncompressedBytes": 62754
     },
     "data/segments/observations/xbox-na/2026/11/86.jsonl.gz": {
-      "records": 430,
-      "sha256": "be531b6f26a7f64a43179fa09623febec9a95d0534283d1e029af5b4585334e8",
+      "records": 431,
+      "sha256": "4ecded2cb7f3c9333fc8ff71094d876aba98c4ae3c80b1f1ceefe51126321d4b",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5019,
-      "uncompressedBytes": 71682
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5024,
+      "uncompressedBytes": 71847
     },
     "data/segments/observations/xbox-na/2026/11/87.jsonl.gz": {
       "records": 394,
@@ -22954,20 +22954,20 @@
       "uncompressedBytes": 60120
     },
     "data/segments/observations/xbox-na/2026/11/89.jsonl.gz": {
-      "records": 438,
-      "sha256": "1c315abad2c7afd3e2d848f677d89ea7a9b3ffc5b3191eaab5658a4a12a25288",
+      "records": 440,
+      "sha256": "505c3bf1177f2e001225e72aec6a01953c077c7393443d2d96f7855d4b5efb4f",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 4938,
-      "uncompressedBytes": 72840
+      "lastDate": "2026-11-29",
+      "compressedBytes": 4947,
+      "uncompressedBytes": 73170
     },
     "data/segments/observations/xbox-na/2026/11/90.jsonl.gz": {
-      "records": 430,
-      "sha256": "7c3381a6012e3cc8100a85fa3e302ea793333b307f798c419297e8491965dc31",
+      "records": 431,
+      "sha256": "2e3b9284cb3e42f7faf3f835c5f7e14f8398f2f7bd56383626c631131c3027a4",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5071,
-      "uncompressedBytes": 71614
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5077,
+      "uncompressedBytes": 71778
     },
     "data/segments/observations/xbox-na/2026/11/91.jsonl.gz": {
       "records": 382,
@@ -23026,12 +23026,12 @@
       "uncompressedBytes": 59942
     },
     "data/segments/observations/xbox-na/2026/11/98.jsonl.gz": {
-      "records": 480,
-      "sha256": "de5645be2c7e271fe3dbc084d048988822f22338569a3237e745d6ce38619609",
+      "records": 482,
+      "sha256": "c013bb8318c2b2f06f34785a2c8f00e6f7ceeef7250ac6178347acfc6415487d",
       "firstDate": "2026-11-01",
-      "lastDate": "2026-11-28",
-      "compressedBytes": 5475,
-      "uncompressedBytes": 79845
+      "lastDate": "2026-11-29",
+      "compressedBytes": 5489,
+      "uncompressedBytes": 80173
     },
     "data/segments/observations/xbox-na/2026/11/99.jsonl.gz": {
       "records": 372,
